@@ -1,8 +1,8 @@
 {
-  "repository": "Aethersailor/Custom_OpenClash_Rules",
-  "branch": "main",
+  "repository": "MmDawN/Clash_Rules",
+  "branch": "zq_custom",
   "ref_aliases": [
-    "main"
+    "zq_custom"
   ],
   "public_roots": [
     "cfg",
@@ -10,7 +10,8 @@
     "overwrite",
     "rule",
     "script",
-    "shell"
+    "shell",
+    "zq_custom"
   ],
   "deferred_sources": [
     "rule/Custom_Direct.list",
